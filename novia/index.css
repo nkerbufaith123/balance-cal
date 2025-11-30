@@ -1,0 +1,97 @@
+*{
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+body{
+    margin: 0%;
+    background: #f4f4f4;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    min-height: 100vh;
+}
+.app{
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+.screen{
+    display: none;
+    padding: 20px;
+    animation: fadeIn 0.3s ease;
+}
+.screen.active{
+    display: block;
+}
+@keyframes fadeIn{
+    form{ opacity:0;transform:translateY(10px);}to{ opacity: 1;transform: translate(0);}
+}
+.header{
+    text-align: center;
+    padding: 15px;
+    background: #004d26;
+    color:#fff;
+    font-weight: 600px;
+    border-radius: 20px 20px 0 0 ;
+}
+.balance-card{
+    background: #004d26;
+    color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.balance-card h2{
+    margin: 5px 0;
+}
+button{
+    width: 100%;
+    background: #008f39;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background:#007230 ;
+}
+.form-group{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.success{
+    text-align: center;
+    padding: 20px;
+}
+.success h2{
+    color:#008f39; 
+}
+.emoji{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+@media(max-width:480){
+    .app{
+        border-radius: 0;
+        min-height: 100vh;
+    }
+}
